@@ -1,0 +1,66 @@
+{
+  "customers": [
+    {
+      "external_id": "acme",
+      "name": "Acme Corp",
+      "plan": "enterprise",
+      "segment": "mid-market",
+      "events": [
+        {"days_ago": 3, "author": "dana@acme.com", "text": "Heads up — a bunch of our users are getting kicked out, login seems broken this morning."},
+        {"days_ago": 2, "author": "dana@acme.com", "text": "Still can't log in on our end. This is blocking the whole team."},
+        {"days_ago": 1, "author": "raj@acme.com", "text": "Any update on the login issue? We're a few days in now and it's getting urgent."},
+        {"days_ago": 0, "hours_ago": 5, "author": "dana@acme.com", "text": "This is really frustrating — we have a board demo tomorrow and login is still down."}
+      ]
+    },
+    {
+      "external_id": "globex",
+      "name": "Globex",
+      "plan": "growth",
+      "segment": "smb",
+      "events": [
+        {"days_ago": 5, "kind": "system", "author": "billing-bot", "text": "Payment failed: invoice #4021 for $2,400 was declined (card expired)."},
+        {"days_ago": 4, "author": "mei@globex.com", "text": "We got a notice our payment didn't go through — can someone help us sort out the billing?"},
+        {"days_ago": 2, "author": "mei@globex.com", "text": "Following up on the failed invoice — still need this resolved before month end."}
+      ]
+    },
+    {
+      "external_id": "initech",
+      "name": "Initech",
+      "plan": "growth",
+      "segment": "smb",
+      "events": [
+        {"days_ago": 18, "author": "peter@initech.com", "text": "Starting our onboarding this week — we'll begin the data import setup and configuration."}
+      ]
+    },
+    {
+      "external_id": "hooli",
+      "name": "Hooli",
+      "plan": "enterprise",
+      "segment": "mid-market",
+      "events": [
+        {"days_ago": 8, "author": "gavin@hooli.com", "text": "Is there any way to export reports to CSV? Finance needs it and it's blocking our rollout."},
+        {"days_ago": 5, "author": "gavin@hooli.com", "text": "Still waiting on the CSV export feature — we can't move forward without it."}
+      ]
+    },
+    {
+      "external_id": "umbrella",
+      "name": "Umbrella Co",
+      "plan": "starter",
+      "segment": "smb",
+      "events": [
+        {"days_ago": 6, "author": "alice@umbrella.co", "text": "Happy Friday team! 🎉"},
+        {"days_ago": 4, "author": "alice@umbrella.co", "text": "Just wanted to say the new dashboard is great — our analysts love it. Thanks!"},
+        {"days_ago": 1, "author": "alice@umbrella.co", "text": "Thanks again for the quick help last week, all good on our end 🙏"}
+      ]
+    },
+    {
+      "external_id": "stark",
+      "name": "Stark Industries",
+      "plan": "enterprise",
+      "segment": "enterprise",
+      "events": [
+        {"days_ago": 10, "author": "pepper@stark.com", "text": "Onboarding wrapped up and the team is up and running. Thanks for all the help!"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Task spec (company's proprietary doc — not part of the deliverable)
+*.pdf
+
+# Env / secrets
+.env
+backend/.env
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# fastembed model cache (downloaded at runtime)
+backend/.fastembed_cache/
